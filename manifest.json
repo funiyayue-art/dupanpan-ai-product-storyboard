@@ -1,0 +1,70 @@
+{
+  "title": "90天，从小白到AI产品经理",
+  "format": "9:16 static storyboard",
+  "fps": "static frames",
+  "frames": [
+    {
+      "frame": 1,
+      "file": "frame_01.png",
+      "duration_sec": 4,
+      "title": "我正在做一件全新的事",
+      "voiceover": "从讲高数，到公开学习AI产品，我要换一条主线。"
+    },
+    {
+      "frame": 2,
+      "file": "frame_02.png",
+      "duration_sec": 4,
+      "title": "过去：把高数讲明白",
+      "voiceover": "过去两年，我从零学高数，也做过高数共学项目。"
+    },
+    {
+      "frame": 3,
+      "file": "frame_03.png",
+      "duration_sec": 4,
+      "title": "我意识到：内容不是产品",
+      "voiceover": "真正有价值的，是把需求、产品和商业闭环跑通。"
+    },
+    {
+      "frame": 4,
+      "file": "frame_04.png",
+      "duration_sec": 4,
+      "title": "十年跨了五次界",
+      "voiceover": "HR、电商、内容、数学教育，再到AI产品。"
+    },
+    {
+      "frame": 5,
+      "file": "frame_05.png",
+      "duration_sec": 4,
+      "title": "AI来了，业务人开始提问",
+      "voiceover": "他们问的不是技术名词，而是能不能省钱、赚钱。"
+    },
+    {
+      "frame": 6,
+      "file": "frame_06.png",
+      "duration_sec": 4,
+      "title": "我要做业务和AI之间的翻译者",
+      "voiceover": "把听不懂的AI，翻译成业务能执行的方案。"
+    },
+    {
+      "frame": 7,
+      "file": "frame_07.png",
+      "duration_sec": 4,
+      "title": "但我现在确实是小白",
+      "voiceover": "不会代码，工具还没装，所以我要公开学习。"
+    },
+    {
+      "frame": 8,
+      "file": "frame_08.png",
+      "duration_sec": 4,
+      "title": "90天，从小白到AI产品经理",
+      "voiceover": "接下来12周，我会按认知、实操、行业三条线推进。"
+    },
+    {
+      "frame": 9,
+      "file": "frame_09.png",
+      "duration_sec": 4,
+      "title": "如果你也想转型AI产品",
+      "voiceover": "关注这个号，我们一起走完这12周。"
+    }
+  ]
+}

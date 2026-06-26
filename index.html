@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>90天，从小白到AI产品经理｜杜盘盘静态分镜</title>
+  <meta name="description" content="杜盘盘《90天，从小白到AI产品经理》视频号静态分镜交付：9张竖屏画面、旁白、角色动作和剪辑素材。">
+  <style>
+    :root { --bg:#faf8f2; --paper:#ffffff; --ink:#191916; --muted:#6d695f; --line:#ded8ca; --red:#d64a38; --blue:#2f79be; --green:#3a9365; --amber:#d6a13a; --purple:#7d5bb4; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin:0; background:var(--bg); color:var(--ink); font-family:"Microsoft YaHei","PingFang SC",system-ui,sans-serif; line-height:1.65; }
+    a { color:inherit; }
+    .topbar { position:sticky; top:0; z-index:10; display:flex; align-items:center; justify-content:space-between; gap:16px; padding:12px 24px; border-bottom:1px solid var(--line); background:rgba(250,248,242,.94); backdrop-filter:blur(10px); }
+    .brand { display:flex; align-items:center; gap:10px; font-weight:800; letter-spacing:0; }
+    .mark { display:grid; place-items:center; width:32px; height:32px; border:2px solid var(--ink); border-radius:6px; color:var(--red); background:var(--paper); font-weight:900; }
+    .nav { display:flex; gap:14px; color:var(--muted); font-size:14px; }
+    .nav a { text-decoration:none; }
+    .nav a:hover { color:var(--ink); }
+    .wrap { width:min(1180px, calc(100% - 40px)); margin:0 auto; }
+    .hero { display:grid; grid-template-columns:minmax(0,.92fr) minmax(360px,1.08fr); gap:42px; align-items:center; min-height:calc(100vh - 58px); padding:38px 0 52px; }
+    .eyebrow { margin:0 0 10px; color:var(--red); font-weight:800; letter-spacing:0; }
+    h1 { margin:0; font-size:clamp(44px,5.2vw,82px); line-height:1.05; letter-spacing:0; }
+    .lede { max-width:640px; margin:22px 0 0; color:var(--muted); font-size:19px; }
+    .meta-row { display:flex; flex-wrap:wrap; gap:10px; margin:28px 0 0; }
+    .tag { padding:6px 10px; border:1px solid var(--line); border-radius:6px; background:var(--paper); font-size:14px; color:var(--muted); }
+    .actions { display:flex; flex-wrap:wrap; gap:12px; margin:30px 0 0; }
+    .button { display:inline-flex; align-items:center; gap:8px; min-height:42px; padding:9px 14px; border:2px solid var(--ink); border-radius:8px; background:var(--paper); color:var(--ink); font-weight:800; text-decoration:none; cursor:pointer; }
+    .button.primary { background:var(--ink); color:var(--paper); }
+    .stage { display:grid; grid-template-columns:330px minmax(0,1fr); gap:22px; align-items:center; }
+    .phone { width:330px; aspect-ratio:9/16; padding:8px; border:3px solid var(--ink); border-radius:8px; background:var(--ink); box-shadow:0 18px 45px rgba(25,25,22,.16); }
+    .phone img { width:100%; height:100%; display:block; border-radius:4px; object-fit:cover; background:var(--paper); }
+    .panel { padding:18px; border:1px solid var(--line); border-radius:8px; background:var(--paper); }
+    .frame-no { color:var(--red); font-size:14px; font-weight:900; }
+    .panel h2 { margin:4px 0 12px; font-size:28px; line-height:1.2; letter-spacing:0; }
+    .panel p { margin:0; color:var(--muted); }
+    .controls { display:flex; flex-wrap:wrap; gap:10px; margin-top:18px; }
+    .icon-button { width:42px; height:42px; border:2px solid var(--ink); border-radius:8px; background:var(--paper); color:var(--ink); font-size:20px; font-weight:900; cursor:pointer; }
+    .icon-button.active { background:var(--ink); color:var(--paper); }
+    section { padding:60px 0; }
+    section h2 { margin:0 0 22px; font-size:34px; line-height:1.2; letter-spacing:0; }
+    .section-head { display:flex; align-items:end; justify-content:space-between; gap:18px; margin-bottom:22px; border-bottom:1px solid var(--line); padding-bottom:16px; }
+    .section-head p { max-width:560px; margin:0; color:var(--muted); }
+    .grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; }
+    .frame-card { border:1px solid var(--line); border-radius:8px; background:var(--paper); overflow:hidden; }
+    .frame-card img { width:100%; display:block; background:var(--bg); }
+    .frame-card div { padding:14px; }
+    .frame-card h3 { margin:0 0 8px; font-size:18px; line-height:1.35; letter-spacing:0; }
+    .frame-card p { margin:0; color:var(--muted); font-size:14px; }
+    .table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:8px; background:var(--paper); }
+    table { width:100%; min-width:880px; border-collapse:collapse; font-size:14px; }
+    th,td { padding:12px 14px; border-bottom:1px solid var(--line); text-align:left; vertical-align:top; }
+    th { color:var(--muted); font-weight:800; }
+    tr:last-child td { border-bottom:0; }
+    .download-list { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+    .download-item { display:flex; justify-content:space-between; gap:18px; padding:14px; border:1px solid var(--line); border-radius:8px; background:var(--paper); text-decoration:none; }
+    .download-item strong { display:block; }
+    .download-item span { color:var(--muted); font-size:14px; }
+    footer { padding:34px 0 50px; border-top:1px solid var(--line); color:var(--muted); font-size:14px; }
+    @media (max-width:980px) { .hero { grid-template-columns:1fr; min-height:auto; } .stage { grid-template-columns:1fr; } .phone { width:min(100%,360px); margin:0 auto; } .grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .download-list { grid-template-columns:1fr; } }
+    @media (max-width:640px) { .topbar { align-items:flex-start; flex-direction:column; } .nav { width:100%; overflow-x:auto; padding-bottom:2px; } .wrap { width:min(100% - 28px,1180px); } .hero { padding-top:28px; } .grid { grid-template-columns:1fr; } h1 { font-size:42px; } .section-head { display:block; } .section-head p { margin-top:10px; } .panel h2 { font-size:24px; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span class="mark">π</span><span>杜盘盘 · AI Native 公开学习</span></div>
+    <nav class="nav" aria-label="页面导航"><a href="#storyboard">分镜</a><a href="#table">脚本</a><a href="#downloads">素材</a><a href="storyboard.md">Markdown</a></nav>
+  </header>
+  <main>
+    <div class="wrap hero">
+      <section aria-labelledby="title-main">
+        <p class="eyebrow">视频号静态分镜交付</p>
+        <h1 id="title-main">90天，从小白到AI产品经理</h1>
+        <p class="lede">这是一条来自转型声明的静态分镜视频：用几何线条角色，把“高数内容创作者转向AI产品公开学习”的起点讲清楚。</p>
+        <div class="meta-row"><span class="tag">9:16 竖屏</span><span class="tag">9 张分镜</span><span class="tag">36 秒节奏</span><span class="tag">视频号</span><span class="tag">几何线条风格</span></div>
+        <div class="actions"><a class="button primary" href="#storyboard">查看分镜</a><a class="button" href="assets/preview/preview_36s.gif">打开 GIF 预览</a></div>
+      </section>
+      <section class="stage" aria-label="分镜播放器">
+        <div class="phone"><img id="slide" src="assets/frames/frame_01.png" alt="当前分镜画面"></div>
+        <aside class="panel"><div class="frame-no" id="frameNo">01 / 09</div><h2 id="frameTitle">我正在做一件全新的事</h2><p id="frameVoice">从讲高数，到公开学习AI产品，我要换一条主线。</p><p id="frameAction" style="margin-top:12px"></p><div class="controls" aria-label="播放器控制"><button class="icon-button" onclick="prevFrame()" title="上一张" aria-label="上一张">‹</button><button class="icon-button active" onclick="togglePlay()" id="playButton" title="播放或暂停" aria-label="播放或暂停">Ⅱ</button><button class="icon-button" onclick="nextFrame()" title="下一张" aria-label="下一张">›</button></div></aside>
+      </section>
+    </div>
+    <section id="storyboard" class="wrap"><div class="section-head"><h2>全部分镜</h2><p>每张图对应一个观点推进：从身份切换，到问题洞察，再到12周公开学习承诺。</p></div><div class="grid" id="frameGrid"></div></section>
+    <section id="table" class="wrap"><div class="section-head"><h2>旁白与动作</h2><p>导入剪映时，建议每张图停留4秒；也可以直接使用仓库里的字幕文件。</p></div><div class="table-wrap"><table><thead><tr><th>镜头</th><th>画面标题</th><th>旁白</th><th>角色动作</th></tr></thead><tbody id="frameRows"></tbody></table></div></section>
+    <section id="downloads" class="wrap"><div class="section-head"><h2>素材文件</h2><p>这些文件可以作为读者可见交付，也可以继续复用到后续文章的视频号静态分镜中。</p></div><div class="download-list"><a class="download-item" href="assets/preview/contact_sheet.png"><strong>9张总览图</strong><span>contact_sheet.png</span></a><a class="download-item" href="assets/preview/cover.png"><strong>封面图</strong><span>cover.png</span></a><a class="download-item" href="assets/preview/preview_36s.gif"><strong>36秒预览</strong><span>preview_36s.gif</span></a><a class="download-item" href="voiceover_subtitles.srt"><strong>字幕文件</strong><span>voiceover_subtitles.srt</span></a><a class="download-item" href="edit_decision_list.csv"><strong>剪辑表</strong><span>edit_decision_list.csv</span></a><a class="download-item" href="storyboard.md"><strong>完整分镜说明</strong><span>storyboard.md</span></a></div></section>
+  </main>
+  <footer><div class="wrap">杜盘盘 2026年6月 · 从高数内容创作者到AI产品公开学习者</div></footer>
+  <script>
+    const frames = [
+  {
+    "id": 1,
+    "title": "我正在做一件全新的事",
+    "voice": "从讲高数，到公开学习AI产品，我要换一条主线。",
+    "action": "学习者站在高数黑板和AI流程图之间，双手展开，宣布转型。"
+  },
+  {
+    "id": 2,
+    "title": "过去：把高数讲明白",
+    "voice": "过去两年，我从零学高数，也做过高数共学项目。",
+    "action": "学习者在黑板前书写，高数粉丝/学习者在旁边看笔记。"
+  },
+  {
+    "id": 3,
+    "title": "我意识到：内容不是产品",
+    "voice": "真正有价值的，是把需求、产品和商业闭环跑通。",
+    "action": "学习者指向“用户需求→内容产品→商业闭环”，AI产品经理补充解释。"
+  },
+  {
+    "id": 4,
+    "title": "十年跨了五次界",
+    "voice": "HR、电商、内容、数学教育，再到AI产品。",
+    "action": "学习者沿着HR、电商、内容、数学、AI产品五个台阶向前走。"
+  },
+  {
+    "id": 5,
+    "title": "AI来了，业务人开始提问",
+    "voice": "他们问的不是技术名词，而是能不能省钱、赚钱。",
+    "action": "业务人指着机器人/工厂线提问，学习者在旁思考。"
+  },
+  {
+    "id": 6,
+    "title": "我要做业务和AI之间的翻译者",
+    "voice": "把听不懂的AI，翻译成业务能执行的方案。",
+    "action": "业务人交出口头需求，学习者把它翻译成任务卡，AI产品经理和Agent接收。"
+  },
+  {
+    "id": 7,
+    "title": "但我现在确实是小白",
+    "voice": "不会代码，工具还没装，所以我要公开学习。",
+    "action": "学习者面对不会代码、工具未安装等卡片思考，打开“公开学习”笔记。"
+  },
+  {
+    "id": 8,
+    "title": "90天，从小白到AI产品经理",
+    "voice": "接下来12周，我会按认知、实操、行业三条线推进。",
+    "action": "学习者站在12周日历和三条学习线旁讲解，Agent待命。"
+  },
+  {
+    "id": 9,
+    "title": "如果你也想转型AI产品",
+    "voice": "关注这个号，我们一起走完这12周。",
+    "action": "学习者、业务人、AI产品经理、Agent一起沿12周路径向前走，出现关注CTA。"
+  }
+];
+    let current = 0;
+    let timer = null;
+    function pad(n) { return String(n).padStart(2, '0'); }
+    function renderFrame() { const frame = frames[current]; document.getElementById('slide').src = 'assets/frames/frame_' + pad(frame.id) + '.png'; document.getElementById('slide').alt = pad(frame.id) + ' ' + frame.title; document.getElementById('frameNo').textContent = pad(frame.id) + ' / ' + pad(frames.length); document.getElementById('frameTitle').textContent = frame.title; document.getElementById('frameVoice').textContent = frame.voice; document.getElementById('frameAction').textContent = frame.action; }
+    function nextFrame() { current = (current + 1) % frames.length; renderFrame(); }
+    function prevFrame() { current = (current + frames.length - 1) % frames.length; renderFrame(); }
+    function togglePlay() { const button = document.getElementById('playButton'); if (timer) { clearInterval(timer); timer = null; button.textContent = '▶'; button.classList.remove('active'); return; } timer = setInterval(nextFrame, 4000); button.textContent = 'Ⅱ'; button.classList.add('active'); }
+    function renderGrid() { const grid = document.getElementById('frameGrid'); grid.innerHTML = frames.map(function(frame) { return '<article class="frame-card"><img src="assets/frames/frame_' + pad(frame.id) + '.png" alt="' + pad(frame.id) + ' ' + frame.title + '"><div><h3>' + pad(frame.id) + ' · ' + frame.title + '</h3><p>' + frame.voice + '</p></div></article>'; }).join(''); }
+    function renderRows() { const rows = document.getElementById('frameRows'); rows.innerHTML = frames.map(function(frame) { return '<tr><td>' + pad(frame.id) + '</td><td>' + frame.title + '</td><td>' + frame.voice + '</td><td>' + frame.action + '</td></tr>'; }).join(''); }
+    renderFrame(); renderGrid(); renderRows(); timer = setInterval(nextFrame, 4000);
+  </script>
+</body>
+</html>
